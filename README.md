@@ -29,11 +29,7 @@ A microservices platform where an AI examiner runs a timed oral exam against a c
 A bilingual (English/Spanish) portal that helps rural patients managing chronic conditions stay connected to their care team through voice, text, and picture-based check-ins. I built most of the React frontend, including the language switching, and helped with the ElevenLabs voice and Gemini insight features.
 
 - [Repository](https://github.com/MasonNjos/HackAZ2026)
-- [Devpost](https://devpost.com/software/YOUR-PROJECT-LINK)
 
-### More projects
-- [PROJECT NAME](https://github.com/YOUR-USERNAME/YOUR-REPO): one line on what it does and the tools used
-- [Personal portfolio site](https://YOUR-PORTFOLIO-LINK): Next.js, Tailwind, shadcn/ui
 
 ## Tools I use
 
@@ -45,6 +41,4 @@ A bilingual (English/Spanish) portal that helps rural patients managing chronic 
 
 ## Get in touch
 
-- [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
-- [Portfolio](https://YOUR-PORTFOLIO-LINK)
-- Email: YOUR-EMAIL
+- [LinkedIn](www.linkedin.com/in/drivera2003)
